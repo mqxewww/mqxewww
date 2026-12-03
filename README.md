@@ -34,9 +34,9 @@ I come from 🇫🇷 France and I'm passionate about technology. I love explorin
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#10](https://github.com/mqxewww/portfolio/pull/10) in [mqxewww/portfolio](https://github.com/mqxewww/portfolio)
-2. 💪 Opened PR [#10](https://github.com/mqxewww/portfolio/pull/10) in [mqxewww/portfolio](https://github.com/mqxewww/portfolio)
-3. ℹ️ Assigned PR [#10](https://github.com/mqxewww/portfolio/pull/10) in [mqxewww/portfolio](https://github.com/mqxewww/portfolio)
-4. 🎉 Merged PR [#8](https://github.com/mqxewww/portfolio/pull/8) in [mqxewww/portfolio](https://github.com/mqxewww/portfolio)
-5. 💪 Opened PR [#8](https://github.com/mqxewww/portfolio/pull/8) in [mqxewww/portfolio](https://github.com/mqxewww/portfolio)
+1. 🎉 Merged PR [#17](https://github.com/mqxewww/selection-qx/pull/17) in [mqxewww/selection-qx](https://github.com/mqxewww/selection-qx)
+2. ℹ️ Assigned PR [#17](https://github.com/mqxewww/selection-qx/pull/17) in [mqxewww/selection-qx](https://github.com/mqxewww/selection-qx)
+3. 💪 Opened PR [#17](https://github.com/mqxewww/selection-qx/pull/17) in [mqxewww/selection-qx](https://github.com/mqxewww/selection-qx)
+4. 🎉 Merged PR [#16](https://github.com/mqxewww/selection-qx/pull/16) in [mqxewww/selection-qx](https://github.com/mqxewww/selection-qx)
+5. ℹ️ Assigned PR [#16](https://github.com/mqxewww/selection-qx/pull/16) in [mqxewww/selection-qx](https://github.com/mqxewww/selection-qx)
 <!--END_SECTION:activity-->
