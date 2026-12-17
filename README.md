@@ -34,9 +34,9 @@ I come from 🇫🇷 France and I'm passionate about technology. I love explorin
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#22](https://github.com/mqxewww/selection-qx/pull/22) in [mqxewww/selection-qx](https://github.com/mqxewww/selection-qx)
-2. 💪 Opened PR [#22](https://github.com/mqxewww/selection-qx/pull/22) in [mqxewww/selection-qx](https://github.com/mqxewww/selection-qx)
-3. ℹ️ Assigned PR [#22](https://github.com/mqxewww/selection-qx/pull/22) in [mqxewww/selection-qx](https://github.com/mqxewww/selection-qx)
-4. 🎉 Merged PR [#21](https://github.com/mqxewww/selection-qx/pull/21) in [mqxewww/selection-qx](https://github.com/mqxewww/selection-qx)
-5. ℹ️ Assigned PR [#21](https://github.com/mqxewww/selection-qx/pull/21) in [mqxewww/selection-qx](https://github.com/mqxewww/selection-qx)
+1. 🎉 Merged PR [#27](https://github.com/mqxewww/selection-qx/pull/27) in [mqxewww/selection-qx](https://github.com/mqxewww/selection-qx)
+2. 💪 Opened PR [#27](https://github.com/mqxewww/selection-qx/pull/27) in [mqxewww/selection-qx](https://github.com/mqxewww/selection-qx)
+3. ℹ️ Assigned PR [#27](https://github.com/mqxewww/selection-qx/pull/27) in [mqxewww/selection-qx](https://github.com/mqxewww/selection-qx)
+4. 🎉 Merged PR [#26](https://github.com/mqxewww/selection-qx/pull/26) in [mqxewww/selection-qx](https://github.com/mqxewww/selection-qx)
+5. ℹ️ Assigned PR [#26](https://github.com/mqxewww/selection-qx/pull/26) in [mqxewww/selection-qx](https://github.com/mqxewww/selection-qx)
 <!--END_SECTION:activity-->
